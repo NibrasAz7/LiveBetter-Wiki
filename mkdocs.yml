@@ -1,0 +1,65 @@
+site_name: LiveBetter Hub Wiki
+site_description: Documentation for the LiveBetter Common European Digital Buildings Hub
+site_url: ""
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+  - attr_list
+
+nav:
+  - Home: index.md
+  - About:
+    - Project Overview: about/project-overview.md
+    - Objectives: about/objectives.md
+    - EU Alignment: about/eu-alignment.md
+  - Hub:
+    - Architecture: hub/architecture.md
+    - Data Engine: hub/data-engine.md
+    - Smart Contracts: hub/smart-contracts.md
+    - Services:
+      - Certification: hub/services/certification.md
+      - Inspection: hub/services/inspection.md
+      - Performance: hub/services/performance.md
+      - Renovation: hub/services/renovation.md
+      - Activation: hub/services/activation.md
+  - Work Packages:
+    - WP4 Overview: work-packages/wp4-overview.md
+    - T4.1 BSO Integration: work-packages/t4-1-bso-integration.md
+    - T4.2 Smart Contracts: work-packages/t4-2-smart-contracts.md
+    - T4.3 Data Aggregation: work-packages/t4-3-data-aggregation.md
+    - T4.4 Virtual Assistant: work-packages/t4-4-virtual-assistant.md
+  - Stakeholders:
+    - End-User Groups: stakeholders/end-user-groups.md
+    - Community of Practice: stakeholders/community-of-practice.md
+  - API: api/getting-started.md
+  - FAQ: faq.md
