@@ -11,10 +11,10 @@ theme:
     - scheme: default
       primary: custom
       accent: custom
-  font:
-    text: Inter
-    code: Roboto Mono
+  font: false
   features:
+    - navigation.instant
+    - navigation.instant.prefetch
     - navigation.sections
     - navigation.expand
     - navigation.top
