@@ -1,13 +1,14 @@
-# PERFORMANCE Service
+# Performance Intelligence
 
-Using **Digital Twins** to optimize building management, specifically balancing energy performance with occupant comfort.
+AI tools that predict and optimize energy use and indoor comfort in real time, helping buildings run better day-to-day with less waste and fewer comfort complaints.
 
 ## Overview
 
-The Performance service creates Digital Twin representations of buildings to simulate, monitor, and optimize their energy usage while maintaining comfortable conditions for occupants.
+The Performance Intelligence service deploys Digital Twin-based services for "PERFORMANCE-vs-COMFORT" Optimization, as well as "ACTIVATION" through Flexibility Management and Demand Response for Active, Smart Grid-ready Buildings.
 
 ## Key Features
 
-- Digital Twin-based building simulation
-- Real-time performance monitoring
-- Energy performance vs. comfort optimization
+- **Real-time energy prediction** — AI models that forecast energy consumption and indoor conditions
+- **Digital Twin simulation** — Virtual building replicas for scenario testing and optimization
+- **Comfort-aware optimization** — Balancing energy savings with occupant comfort automatically
+- **Continuous monitoring** — Day-to-day performance tracking with actionable insights

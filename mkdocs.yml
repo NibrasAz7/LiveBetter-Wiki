@@ -4,27 +4,25 @@ site_url: ""
 
 theme:
   name: material
+  logo: assets/images/logo.svg
+  favicon: assets/images/logo.jpg
+  custom_dir: overrides
   palette:
     - scheme: default
-      primary: teal
-      accent: amber
-      toggle:
-        icon: material/brightness-7
-        name: Switch to dark mode
-    - scheme: slate
-      primary: teal
-      accent: amber
-      toggle:
-        icon: material/brightness-4
-        name: Switch to light mode
+      primary: custom
+      accent: custom
+  font:
+    text: Inter
+    code: Roboto Mono
   features:
-    - navigation.tabs
     - navigation.sections
     - navigation.expand
     - navigation.top
+    - navigation.indexes
     - search.suggest
     - search.highlight
     - content.tabs.link
+    - toc.integrate
 
 plugins:
   - search
@@ -35,6 +33,22 @@ markdown_extensions:
   - pymdownx.superfences
   - tables
   - attr_list
+  - md_in_html
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/linkedin
+      link: https://livebetterproject.eu/
+      name: LinkedIn
+    - icon: fontawesome/brands/instagram
+      link: https://livebetterproject.eu/
+      name: Instagram
+    - icon: fontawesome/solid/envelope
+      link: mailto:vmarinakis@epu.ntua.gr
+      name: Email
 
 nav:
   - Home: index.md
@@ -52,14 +66,5 @@ nav:
       - Performance: hub/services/performance.md
       - Renovation: hub/services/renovation.md
       - Activation: hub/services/activation.md
-  - Work Packages:
-    - WP4 Overview: work-packages/wp4-overview.md
-    - T4.1 BSO Integration: work-packages/t4-1-bso-integration.md
-    - T4.2 Smart Contracts: work-packages/t4-2-smart-contracts.md
-    - T4.3 Data Aggregation: work-packages/t4-3-data-aggregation.md
-    - T4.4 Virtual Assistant: work-packages/t4-4-virtual-assistant.md
-  - Stakeholders:
-    - End-User Groups: stakeholders/end-user-groups.md
-    - Community of Practice: stakeholders/community-of-practice.md
-  - API: api/getting-started.md
+  - Consortium: consortium.md
   - FAQ: faq.md

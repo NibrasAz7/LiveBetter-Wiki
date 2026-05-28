@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+{% block tabs %}
+  {{ super() }}
+  <div style="background:#fff; border-bottom:1px solid #eee; padding:0.3rem 1rem; text-align:right;">
+    <a href="https://livebetterproject.eu/" target="_blank" rel="noopener"
+       style="color:#c8102e; font-size:0.8rem; font-weight:600; text-decoration:none; margin-right:1rem;">
+      Main Site ↗
+    </a>
+    <a href="https://livebetterproject.eu/business-use-cases" target="_blank" rel="noopener"
+       style="color:#555; font-size:0.75rem; text-decoration:none; margin-right:1rem;">
+      Business Cases ↗
+    </a>
+    <a href="https://livebetterproject.eu/services" target="_blank" rel="noopener"
+       style="color:#555; font-size:0.75rem; text-decoration:none; margin-right:1rem;">
+      Services ↗
+    </a>
+    <a href="https://livebetterproject.eu/consortium" target="_blank" rel="noopener"
+       style="color:#555; font-size:0.75rem; text-decoration:none;">
+      Consortium ↗
+    </a>
+  </div>
+{% endblock %}
+
+{% block footer %}
+<footer class="md-footer">
+  <div class="custom-footer">
+
+    <div class="custom-footer__funding">
+      <div class="custom-footer__logos">
+        <img src="{{ 'assets/images/life-logo.png' | url }}" alt="LIFE Programme">
+      </div>
+      <p class="custom-footer__funding-text">
+        This project has received funding from the European Union's LIFE research and innovation programme under grant agreement No 101215721.<br><br>
+        Funded by the European Union. Views and opinions expressed are, however, those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Executive Agency - REA. Neither the European Union nor REA can be held responsible for them.
+      </p>
+    </div>
+
+    <div class="custom-footer__developed">
+      <img src="{{ 'assets/images/univpm_logo.png' | url }}" alt="UNIVPM">
+      <span>Developed by UNIVPM-DIISM</span>
+    </div>
+
+    <div class="custom-footer__contact">
+      <h4>Contact</h4>
+      <p>Prof. Vaggelis Marinakis — <a href="mailto:vmarinakis@epu.ntua.gr">vmarinakis@epu.ntua.gr</a></p>
+      <p>Dr. Elissaios Sarmas — <a href="mailto:esarmas@epu.ntua.gr">esarmas@epu.ntua.gr</a></p>
+      <p>Vasilis Michalakopoulos — <a href="mailto:vmichalakopoulos@epu.ntua.gr">vmichalakopoulos@epu.ntua.gr</a></p>
+    </div>
+
+    <div class="custom-footer__links">
+      <a href="mailto:vmarinakis@epu.ntua.gr">📧 Email</a>
+      <a href="https://livebetterproject.eu/" target="_blank">🔗 LinkedIn</a>
+      <a href="https://livebetterproject.eu/" target="_blank">📷 Instagram</a>
+    </div>
+
+  </div>
+</footer>
+{% endblock %}

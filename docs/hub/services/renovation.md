@@ -1,13 +1,15 @@
-# RENOVATION Service
+# Renovation Planning & Finance
 
-Assisting with the **planning and financing** of building upgrades.
+Decision support for deep renovation, combining building data with technical options and financial simulation to plan interventions and unlock investment-ready renovation pathways.
 
 ## Overview
 
-The Renovation service provides data-driven recommendations for building upgrade paths, including cost-benefit analysis and financing options.
+The Renovation Planning & Finance service provides data-driven recommendations for building upgrade paths, integrating technical assessment with financial modelling to make deep renovations more accessible and appealing to investors.
 
 ## Key Features
 
-- Smart renovation planning
-- Financial modeling and financing scheme integration
-- Deep renovation pathway recommendations
+- **Technical option analysis** — Evaluate multiple renovation scenarios with data-driven comparisons
+- **Financial simulation** — Model costs, returns, and financing options for each renovation path
+- **Investment-ready pathways** — Generate business cases that attract financing from institutions and ESCOs
+- **Deep renovation focus** — Prioritize interventions that achieve >60% energy savings
+- **Integration with Hub data** — Leverage the LiveBetter Data Warehouse for accurate building baselines
