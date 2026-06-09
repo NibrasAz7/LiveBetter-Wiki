@@ -56,15 +56,31 @@ nav:
     - Project Overview: about/project-overview.md
     - Objectives: about/objectives.md
     - EU Alignment: about/eu-alignment.md
-  - Hub:
-    - Architecture: hub/architecture.md
-    - Data Engine: hub/data-engine.md
-    - Smart Contracts: hub/smart-contracts.md
-    - Services:
-      - Certification: hub/services/certification.md
-      - Inspection: hub/services/inspection.md
-      - Performance: hub/services/performance.md
-      - Renovation: hub/services/renovation.md
-      - Activation: hub/services/activation.md
+  - Services:
+    - Performance:
+      - hub/services/performance/index.md
+      - S3.1.1 Energy Performance & IEQ: hub/services/performance/s3-1-1.md
+      - S3.1.2 NILM Digital Twin: hub/services/performance/s3-1-2.md
+      - S3.1.3 Comfort Contract: hub/services/performance/s3-1-3.md
+    - Certification:
+      - hub/services/certification/index.md
+      - S3.2.1 Dynamic EPC Generator: hub/services/certification/s3-2-1.md
+      - S3.2.2 EPC Checker: hub/services/certification/s3-2-2.md
+      - S3.2.3 EPC Visualizer & ECM: hub/services/certification/s3-2-3.md
+    - Inspection:
+      - hub/services/inspection/index.md
+      - S3.3.1 Predictive Defects: hub/services/inspection/s3-3-1.md
+      - S3.3.2 Mobile Energy Audits: hub/services/inspection/s3-3-2.md
+      - S3.3.3 AR Inspection: hub/services/inspection/s3-3-3.md
+    - Renovation:
+      - hub/services/renovation/index.md
+      - S3.4.1 Renovation Passports: hub/services/renovation/s3-4-1.md
+      - S3.4.2 Financing Assistant: hub/services/renovation/s3-4-2.md
+      - S3.4.3 M&V Evaluation: hub/services/renovation/s3-4-3.md
+    - Activation:
+      - hub/services/activation/index.md
+      - S3.5.1 Flexibility Management: hub/services/activation/s3-5-1.md
+      - S3.5.2 Load Profiling: hub/services/activation/s3-5-2.md
+      - S3.5.3 DR Optimization: hub/services/activation/s3-5-3.md
   - Consortium: consortium.md
   - FAQ: faq.md

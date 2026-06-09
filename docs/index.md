@@ -7,7 +7,7 @@ Through 6 unique real-world Business Cases and cross-sector collaboration, it tu
 ## What You'll Find Here
 
 - **[About](about/project-overview.md)** — Project background, objectives, and EU strategy alignment
-- **[Hub](hub/architecture.md)** — Architecture, data engine, smart contracts, and the five core services
+- **[Services](hub/services/performance/index.md)** — Five AI-powered services with 15 sub-services
 - **[Consortium](consortium.md)** — Partner organisations across Europe
 - **[FAQ](faq.md)** — Frequently asked questions
 
@@ -15,11 +15,11 @@ Through 6 unique real-world Business Cases and cross-sector collaboration, it tu
 
 | Service | Description |
 |---------|-------------|
-| [Performance Intelligence](hub/services/performance.md) | AI tools that predict and optimize energy use and indoor comfort in real time |
-| [Smart Certification](hub/services/certification.md) | Next-gen EPC services — dynamic, verifiable, and comfort-aware |
-| [Digital Inspection](hub/services/inspection.md) | Predictive analytics, mobile workflows, and AI support for building inspections |
-| [Renovation Planning & Finance](hub/services/renovation.md) | Decision support combining technical options with financial simulation |
-| [Active Building Activation](hub/services/activation.md) | Flexibility management and demand response for smart grid-ready buildings |
+| [Performance](hub/services/performance/index.md) | Enhanced comfort and energy efficiency through AI prediction, Digital Twins, and smart contracts |
+| [Certification](hub/services/certification/index.md) | Automation and enrichment of EPCs with comfort criteria and improved accuracy |
+| [Inspection](hub/services/inspection/index.md) | Predictive defect identification, mobile energy audits, and AR-based inspections |
+| [Renovation](hub/services/renovation/index.md) | Dynamic renovation passports, financing assistance, and post-renovation evaluation |
+| [Activation](hub/services/activation/index.md) | Energy flexibility management, load profiling, and portfolio-level DR optimization |
 
 ## Quick Links
 

@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+
+{% block tabs %}
+  {{ super() }}
+  <nav class="topbar-links">
+    <a href="https://livebetterproject.eu/" target="_blank" rel="noopener" class="topbar-links__main">Main Site ↗</a>
+    <a href="https://livebetterproject.eu/business-use-cases" target="_blank" rel="noopener">Business Cases</a>
+    <a href="https://livebetterproject.eu/services" target="_blank" rel="noopener">Services</a>
+    <a href="https://livebetterproject.eu/consortium" target="_blank" rel="noopener">Consortium</a>
+  </nav>
+{% endblock %}
+
+{% block scripts %}
+  {{ super() }}
+  <script>
+  (function() {
+    var responses = [
+      "Hi there! My AI brain is still being trained. In the meantime, try the search bar at the top — it works great!",
+      "Hello! I'm not quite ready yet — still learning the docs. Use the search bar above to find what you need!",
+      "Hey! I'm currently being trained on the LiveBetter Wiki. For now, the search bar is your best friend!",
+      "Good to see you! I'm still under development. Please use the search bar to explore the documentation.",
+      "Hi! I'm the LiveBetter assistant, but I'm still in training. Try searching the wiki using the search icon above!",
+      "Welcome! I'm not operational just yet — my AI model is being prepared. The search bar can help you in the meantime!",
+      "Hello! I appreciate your curiosity, but I'm still learning. Please use the search feature at the top of the page.",
+      "Hey there! I'll be ready to help soon. For now, hit the search icon in the navbar to find information quickly!"
+    ];
+
+    var bubble = document.createElement('div');
+    bubble.className = 'chat-bubble';
+    bubble.innerHTML = '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>';
+    document.body.appendChild(bubble);
+
+    var panel = document.createElement('div');
+    panel.className = 'chat-panel';
+    panel.innerHTML =
+      '<div class="chat-panel__header">' +
+        '<span>LiveBetter Assistant</span>' +
+        '<button class="chat-panel__close">&times;</button>' +
+      '</div>' +
+      '<div class="chat-panel__messages"></div>' +
+      '<div class="chat-panel__input">' +
+        '<input type="text" placeholder="Ask a question...">' +
+        '<button class="chat-panel__send">&#10148;</button>' +
+      '</div>';
+    document.body.appendChild(panel);
+
+    var msgs = panel.querySelector('.chat-panel__messages');
+    var input = panel.querySelector('.chat-panel__input input');
+    var sendBtn = panel.querySelector('.chat-panel__send');
+    var closeBtn = panel.querySelector('.chat-panel__close');
+
+    function addMsg(text, sender) {
+      var el = document.createElement('div');
+      el.className = 'chat-msg chat-msg--' + sender;
+      el.textContent = text;
+      msgs.appendChild(el);
+      msgs.scrollTop = msgs.scrollHeight;
+    }
+
+    function reply() {
+      setTimeout(function() {
+        addMsg(responses[Math.floor(Math.random() * responses.length)], 'bot');
+      }, 600);
+    }
+
+    bubble.addEventListener('click', function() {
+      panel.classList.toggle('chat-panel--open');
+      if (panel.classList.contains('chat-panel--open') && msgs.children.length === 0) {
+        addMsg("Hi! I'm the LiveBetter assistant. I'm still being trained — try the search bar for now!", 'bot');
+      }
+    });
+
+    closeBtn.addEventListener('click', function() {
+      panel.classList.remove('chat-panel--open');
+    });
+
+    function send() {
+      var text = input.value.trim();
+      if (!text) return;
+      addMsg(text, 'user');
+      input.value = '';
+      reply();
+    }
+
+    sendBtn.addEventListener('click', send);
+    input.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter') send();
+    });
+  })();
+  </script>
+{% endblock %}
+
+{% block footer %}
+<footer class="md-footer">
+  <div class="custom-footer">
+    <div class="custom-footer__row">
+
+      <div class="custom-footer__col custom-footer__col--funding">
+        <img src="{{ 'assets/images/life-logo.png' | url }}" alt="LIFE Programme" loading="lazy">
+        <p>This project has received funding from the European Union's LIFE research and innovation programme under grant agreement No 101215721. Funded by the European Union. Views and opinions expressed are those of the author(s) only and do not necessarily reflect those of the European Union or REA.</p>
+      </div>
+
+      <div class="custom-footer__col custom-footer__col--dev">
+        <img src="{{ 'assets/images/univpm_logo.png' | url }}" alt="UNIVPM" loading="lazy">
+        <span>Developed by UNIVPM-DIISM</span>
+      </div>
+
+      <div class="custom-footer__col custom-footer__col--contact">
+        <strong>Contact</strong>
+        <a href="mailto:vmarinakis@epu.ntua.gr">Prof. V. Marinakis</a>
+        <a href="mailto:esarmas@epu.ntua.gr">Dr. E. Sarmas</a>
+        <a href="mailto:vmichalakopoulos@epu.ntua.gr">V. Michalakopoulos</a>
+        <div class="custom-footer__social">
+          <a href="mailto:vmarinakis@epu.ntua.gr" title="Email">✉</a>
+          <a href="https://livebetterproject.eu/" target="_blank" title="LinkedIn">in</a>
+          <a href="https://livebetterproject.eu/" target="_blank" title="Instagram">📷</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+{% endblock %}
